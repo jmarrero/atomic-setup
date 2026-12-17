@@ -33,20 +33,20 @@ called_workflows:
   # run token as a secret, so that file needs no entry. To move the
   # tracker's pin, add an entry for the new commit first and drop the old
   # one after (README.md, "Moving the wrapper's pin").
-  # 3bbed7bfd3c8 is jmarrero-forge/actions#3 (agentic-job v0.6.9), which
+  # cb9a5e2183e0 is jmarrero-forge/actions#4 (agentic-job v0.6.15), which
   # the tracker's main pins today.
   - workflow: jmarrero-forge/actions/.github/workflows/cgwalters-agentic-job.yml
-    sha: 3bbed7bfd3c81fc6620fd5f49a5c1bbaf4629e6c
+    sha: cb9a5e2183e0a33612af916507dd864e7a464154
     callers:
       repository_ids: [1400840502]
     events: [workflow_dispatch]
-  # The same wrapper at cb9a5e2183e0, jmarrero-forge/actions#4: synced
-  # with cgwalters-forge/actions main and agentic-job v0.6.15, its admit,
+  # The same wrapper at 98bdcfe413c4, jmarrero-forge/actions#5: synced
+  # with cgwalters-forge/actions main and agentic-job v0.6.24, its admit,
   # deployment and tailscale actions pinned at a commit of the same main.
   # Added beside the entry above so that the tracker's pin can move
   # without a gap; drop that one once dispatch.yml names this commit.
   - workflow: jmarrero-forge/actions/.github/workflows/cgwalters-agentic-job.yml
-    sha: cb9a5e2183e0a33612af916507dd864e7a464154
+    sha: 98bdcfe413c491a142c83378797b5d7cab4afa5c
     callers:
       repository_ids: [1400840502]
     events: [workflow_dispatch]
